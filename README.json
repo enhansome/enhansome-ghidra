@@ -19,7 +19,7 @@
             "open_issues": 31,
             "owner": "bootleg",
             "repo": "ret-sync",
-            "stars": 2419,
+            "stars": 2420,
             "topics": [
               "binaryninja",
               "debugger",
@@ -49,7 +49,7 @@
             "open_issues": 63,
             "owner": "cmu-sei",
             "repo": "pharos",
-            "stars": 1749,
+            "stars": 1750,
             "topics": [
               "binary-analysis",
               "reverse-engineering"
@@ -866,10 +866,10 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T10:50:53Z",
-            "open_issues": 2204,
+            "open_issues": 2206,
             "owner": "NationalSecurityAgency",
             "repo": "ghidra",
-            "stars": 101519,
+            "stars": 101589,
             "topics": [
               "disassembler",
               "reverse-engineering",
@@ -985,7 +985,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:38:04.029Z",
+    "last_updated": "2026-11-28T21:39:48.100Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Ghidra materials",
@@ -994,10 +994,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-06-18T04:57:29Z",
-      "open_issues": 5,
+      "open_issues": 6,
       "owner": "AllsafeCyberSecurity",
       "repo": "awesome-ghidra",
-      "stars": 1469,
+      "stars": 1471,
       "topics": [
         "awesome-list",
         "ghidra"
