@@ -19,7 +19,7 @@
             "open_issues": 31,
             "owner": "bootleg",
             "repo": "ret-sync",
-            "stars": 2420,
+            "stars": 2422,
             "topics": [
               "binaryninja",
               "debugger",
@@ -866,10 +866,10 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T10:50:53Z",
-            "open_issues": 2206,
+            "open_issues": 2219,
             "owner": "NationalSecurityAgency",
             "repo": "ghidra",
-            "stars": 101589,
+            "stars": 101702,
             "topics": [
               "disassembler",
               "reverse-engineering",
@@ -985,7 +985,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:39:48.100Z",
+    "last_updated": "2026-11-29T21:39:39.108Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Ghidra materials",
